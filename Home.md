@@ -1,7 +1,7 @@
 # LLM-Powered_Text_Summarizer Using Deepseek-R1 Model
 An  LLM Powered by local model Deepseek-R1 distilled LLM using which helps to "Abstarct Summarization" from the text.
 
-You can Follow me on LinkedIn click here -->-->--->[<img src="Linkein-Image.png" alt="AI Summarizer" width="30" height="30">](https://www.linkedin.com/in/shanmuganathan120) 
+You can Follow me on LinkedIn click here -->-->---> [LinkeIn](https://www.linkedin.com/in/shanmuganathan120)
 
 ### **1. Import Required Libraries**
 ```python
@@ -76,9 +76,9 @@ if __name__ == "__main__":
 
 ---
 ### **6. Output**
-![AI Summarizer](Normal_Interface.png)
+![Normal-Interface](https://github.com/Shanmuganathan2004/LLM-Powered_Text_Summarizer/blob/main/Normal_Interface.png)
 - **`Using Hatsune-Miku-Theme from gradio Library on Huggingface`**
-![Miku-Theme](Hatsune_Miku_Light.png).
+![Hatsune-Miku-Theme](https://github.com/Shanmuganathan2004/LLM-Powered_Text_Summarizer/blob/main/Hatsune_Miku_Light.png)
 - **`Comparision`**
-![Miku-Theme](Interface_comparision.png).  
+![Interface-Comparision](https://github.com/Shanmuganathan2004/LLM-Powered_Text_Summarizer/blob/main/Interface_comparision.png) 
 
